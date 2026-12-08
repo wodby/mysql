@@ -3,7 +3,7 @@
 [![Build Status](https://github.com/wodby/mysql/actions/workflows/workflow.yml/badge.svg)](https://github.com/wodby/mysql/actions/workflows/workflow.yml)
 [![Docker Pulls](https://img.shields.io/docker/pulls/wodby/mysql.svg)](https://hub.docker.com/r/wodby/mysql)
 
-MySQL 8.4 LTS Community Server with Wodby configuration and database operations.
+MySQL 9.7 LTS and 8.4 LTS Community Server with Wodby configuration and database operations.
 
 ## Image revisions
 
@@ -25,17 +25,22 @@ Images are built for `linux/amd64` and `linux/arm64`.
 
 | Tag | Description |
 | --- | --- |
+| `9.7` | Latest Wodby build of the supported MySQL 9.7 LTS patch release |
+| `9` | Latest Wodby MySQL 9 build |
+| `latest` | Latest supported Wodby MySQL build |
+| `9.7-rN` | Immutable Wodby image revision for MySQL 9.7 |
+| `9-rN` | Major-version alias for the same MySQL 9.7 image revision |
 | `8.4` | Latest Wodby build of the supported MySQL 8.4 LTS patch release |
 | `8` | Latest Wodby MySQL 8 build |
-| `latest` | Latest supported Wodby MySQL build |
-| `8.4-rN` | Immutable Wodby image revision |
-| `8-rN` | Major-version alias for the same image revision |
+| `8.4-rN` | Immutable Wodby image revision for MySQL 8.4 |
+| `8-rN` | Major-version alias for the same MySQL 8.4 image revision |
 
 Use image revision tags for production deployments.
 
-Only MySQL 8.4 is built and maintained. The floating `8` and `latest` aliases now
-select 8.4. Before upgrading an existing 8.0 data volume, back it up and follow
-the [MySQL 8.4 upgrade requirements](https://dev.mysql.com/doc/refman/8.4/en/upgrade-prerequisites.html).
+Both MySQL 9.7 LTS and MySQL 8.4 LTS are built and maintained. The floating `9`
+and `latest` aliases select 9.7, while `8` selects 8.4. Before upgrading an
+existing 8.0 or 8.4 data volume, back it up and follow the
+[MySQL upgrade requirements](https://dev.mysql.com/doc/refman/9.7/en/upgrading.html).
 
 ## Configuration
 

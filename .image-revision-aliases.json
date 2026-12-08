@@ -4,7 +4,21 @@
   "versions": [
     {
       "version": {
-        "job": "publish"
+        "env": "MYSQL97"
+      },
+      "variants": [
+        {
+          "short": [
+            "{minor}",
+            "{major}"
+          ],
+          "full": "{version}"
+        }
+      ]
+    },
+    {
+      "version": {
+        "env": "MYSQL84"
       },
       "variants": [
         {
