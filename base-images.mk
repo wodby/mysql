@@ -4,6 +4,7 @@ BASE_IMAGE_REPOSITORY := mysql
 BASE_IMAGE_VERSION_SUFFIX :=
 
 BASE_IMAGE_DIGEST_8.4.13.1 := sha256:32e5836cf9530d670b55a27114f647c7d6bca27efacb87b47f83b41e7362c378
+BASE_IMAGE_DIGEST_9.7.4.1 := sha256:b0007ee20ed1ad58819dda860ec0c5959bb649f2bcfaf5f772ba568a7b950afb
 
 # Build gosu from the same pinned Go image on both target architectures.
 BUILD_IMAGE_GOSU := golang:alpine@sha256:70bd7ddea8b6cbe5d6943cde279d6b67feb10cc924fb9100d1d8757c1575b280
